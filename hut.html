@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>a</title>
+
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+    <link rel="stylesheet" href="./styles/book.css">
+    
+</head>
+<body>
+    <header class="header">
+        <div class="container-bg">
+            <div class="header__inner">
+              
+
+                <nav class="nav">
+                    <ul class="menu">
+                        <li class="menu__item">
+                            <a href="index.html" class="menu__link ">
+                                Home
+                            </a>
+                        </li>
+                        <li class="menu__item">
+                            <a href="#" class="menu__link menu__link_active">
+                                the hut
+                            </a>
+                        </li>
+                        <li class="menu__item">
+                            <a href="area.html" class="menu__link">
+                                The area
+                            </a>
+                        </li>
+                        <li class="menu__item">
+                            <a href="about-us.html" class="menu__link">
+                                about us
+                            </a>
+                        </li>
+                        <li class="menu__item">
+                            <a href="faq.html" class="menu__link">
+                                faq
+                            </a>
+                        </li>
+                    <div class="dropdown">
+                        
+                        
+                    </div>
+                </nav>
+                
+                <a href="#" class="order__link button">
+                    Book Now
+                </a>
+
+                <div class="hamburger">
+                    <span class="line"></span>
+                    <span class="line"></span>
+                    <span class="line"></span>
+                </div>
+
+                <ul class="mobileMenu">
+                    <li class="menu__item">
+                        <a href="index.html" class="menu__link ">
+                            Home
+                        </a>
+                    </li>
+                    <li class="menu__item"> 
+                        <a href="" class="menu__link menu__link_active">
+                            A-frames
+                        </a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="area.html" class="menu__link ">
+                            The area
+                        </a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#" class="menu__link">
+                            booking
+                        </a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="about-us.html" class="menu__link">
+                            about us
+                        </a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="faq.html" class="menu__link">
+                            faq
+                        </a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#" class="order__link button">
+                            Book Now
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </header>
+    
+    <main class="main">
+        <section class="hut__intro">
+            <div class="intro__title">
+                <h1 class="title">A-frames</h1>
+            </div>
+            <div class="slider__container">
+                <div class="hut-slider">
+                    <div class="hut-slider__item ">
+                        <img src="./images/hut-bg-01.jpg" alt="background" class="hut-slider__img">
+                        <div class="slider__overlay "></div>
+                    </div>
+                    <div class="hut-slider__item ">
+                        <img src="./images/hut-bg-02.jpg" alt="background" class="hut-slider__img">
+                        <div class="slider__overlay"></div>
+                    </div>
+                    <div class="hut-slider__item ">
+                        <img src="./images/hut-bg-03.jpg" alt="background" class="hut-slider__img">
+                        <div class="slider__overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hut-items">
+            <div class="container">
+                
+                <div class="hut__item section-item">
+                    <div class="section-slider section-slider1">
+                        <div class="section-slider__items">
+                            <div class="section-slider__item " data-category="1">
+                                <img src="./images/outside-01.jpg" alt="outside">
+                            </div>
+                            <div class="section-slider__item hidden" data-category="2">
+                                <img src="./images/inside-01.jpg" alt="inside">
+                            </div>
+                            <div class="section-slider__item hidden" data-category="3">
+                                <img src="./images/Practicalities-01.jpg" alt="Practicalities">
+                            </div>
+                            <div class="section-slider__item hidden" data-category="4">
+                                <img src="./images/outside-01.jpg" alt="outside">
+                            </div>
+                            <div class="section-slider__item hidden" data-category="5">
+                                <img src="./images/inside-01.jpg" alt="inside">
+                            </div>
+                        </div>
+                    
+                        <div class="section-slider__pagination">
+                            <button class="section-slider__page" data-filter="1">1</button>
+                            <button class="section-slider__page" data-filter="2">2</button>
+                            <button class="section-slider__page" data-filter="3">3</button>
+                            <button class="section-slider__page" data-filter="4">4</button>
+                            <button class="section-slider__page" data-filter="5">5</button>
+                        </div>
+                    </div>
+                    
+                    <div class="hut__item-tab section-tab">
+                        <h2 class="hut__item-title section-title">The Outside</h2>
+                        <div class="hut__item-tab__inner ">
+                            <nav class="tab-menu">
+                                <div class="tab-menu__item tab1 tab1_active" id="menu1Tab1" onClick="JavaScript:selectTab(1);">Hot tube</div>
+                                <div class="tab-menu__item tab1" id="menu1Tab2" onClick="JavaScript:selectTab(2);">Electric car change</div>
+                            </nav>
+                            <p class="tab__item-text" id="tab1Content1">
+                                Løvtag’s three exclusive and comfortable cabins, Et, Ro and Ly, are designed by architect Sigurd Larsen. They all have an open space with a double bed, a double sofa bed, kitchen, separate toilet and an outdoor shower. On the roof, surrounded by treetops, there is a terrace, which is about nine meters above ground. 
+                            </p>
+                            <p class="tab__item-text" id="tab1Content2">
+                                The Glass frames offer a seamless blend of nature and luxury. Each cabin is equipped with modern amenities to ensure a comfortable and memorable stay. From the moment you arrive, the serene surroundings and thoughtfully designed spaces invite you to relax and recharge. Whether you're enjoying a morning coffee on the deck or stargazing from the rooftop terrace, every detail has been crafted to provide a unique and immersive experience.
+</p>   
+                            </p>
+                        </div>
+                    </div> 
+                </div>
+
+
+                 
+                <div class="hut__item section-item">
+                    <div class="hut__item-slider section__item-slider2">
+                        <div class="section-slider section-slider2">
+                            <div class="section-slider__items">
+                                <div class="section-slider__item " data-category="1">
+                                    <img src="./images/outside-01.jpg" alt="outside">
+                                </div>
+                                <div class="section-slider__item hidden" data-category="2">
+                                    <img src="./images/inside-01.jpg" alt="inside">
+                                </div>
+                                <div class="section-slider__item hidden" data-category="3">
+                                    <img src="./images/Practicalities-01.jpg" alt="Practicalities">
+                                </div>
+                                <div class="section-slider__item hidden" data-category="4">
+                                    <img src="./images/outside-01.jpg" alt="outside">
+                                </div>
+                                <div class="section-slider__item hidden" data-category="5">
+                                    <img src="./images/inside-01.jpg" alt="inside">
+                                </div>
+                            </div>
+                        
+                            <div class="section-slider__pagination">
+                                <button class="section-slider__page" data-filter="1">1</button>
+                                <button class="section-slider__page" data-filter="2">2</button>
+                                <button class="section-slider__page" data-filter="3">3</button>
+                                <button class="section-slider__page" data-filter="4">4</button>
+                                <button class="section-slider__page" data-filter="5">5</button>
+                            </div>
+                        </div>
+                     <div class="hut__item-tab section-tab">
+                        <h2 class="hut__item-title section-title">The Inside</h2>
+                        <div class="hut__item-tab__inner ">
+                            <nav class="tab-menu">
+                                <div class="tab-menu__item tab2  tab2_active" id="menu1Tab1" onClick="JavaScript:selectTab2(1);">Space</div>
+                                <div class="tab-menu__item tab2" id="menu1Tab1" onClick="JavaScript:selectTab2(2);">Kitchen</div>
+                                <div class="tab-menu__item tab2" id="menu1Tab1" onClick="JavaScript:selectTab2(3);">Bathroom</div>
+                            </nav>
+                            <p class="tab__item-text" id="tab2Content1">
+                                Løvtag’s three exclusive and comfortable cabins, Et, Ro and Ly, are designed by architect Sigurd Larsen. They all have an open space with a double bed, a double sofa bed, kitchen, separate toilet and an outdoor shower. On the roof, surrounded by treetops, there is a terrace, which is about nine meters above ground. The cottages are built around tall, old trees that go through the entire cottage from floor to ceiling.
+                            </p>
+                            <p class="tab__item-text" id="tab2Content2">
+                                The fully equipped kitchen allows you to prepare delicious meals with ease. You'll find everything you need, including a refrigerator, stovetop, and a selection of utensils and cookware. The interiors reflect a minimalist yet cozy design, ensuring that the natural light and the views outside are the main attraction. The warmth of the wood and the clean lines of the furniture create a harmonious and welcoming space.
+                            </p>
+                            </p>
+                            <p class="tab__item-text" id="tab2Content3">
+                                The bathroom is designed to offer a spa-like experience. It includes a spacious shower area and eco-friendly toiletries, adding a touch of sustainability to your stay. Large windows invite natural light, while maintaining your privacy with frosted glass panels. This thoughtful design ensures that your connection to nature is never compromised, even while indoors. 
+                            </p>
+                        </div>
+                    </div> 
+                </div>        </div>
+                        </div>
+                        <div class="slider__progressive-bar">
+                            <p class="counter__text">
+
+
+
+            </div>
+        </section>  
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer-left">
+                    <p class="footer__title">Newsletter</p>
+                    <form action="#" class="letter">
+                        <input class="letter__inp" type="email" placeholder="Email Adrdess">
+                    </form>
+                    <p class="footer__text">
+                        Sign up to our newsletter for special things and receive 10% off your next order.
+                    </p>
+                    <p class="copyright">© 2021 The Glass Huts</p>
+                </div>
+                <div class="footer-right">
+                    
+                    <div class="cards">
+                        <img src="./images/icon/paypal.svg" alt="paypal" class="card__img">
+                        <img src="./images/icon/mastercard.svg" alt="mastercard" class="card__img">
+                        <img src="./images/icon/visa.svg" alt="visa" class="card__img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/app.js"></script>
+    <script src="./js/book.js"></script>
+</body>
+</html>
